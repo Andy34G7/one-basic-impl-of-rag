@@ -6,13 +6,13 @@ A RAG can be broken down into steps as follows:-
     b. Chunk Data
     c. Embed data to a vectorDB
 2. Retrieval and Generation
-    a. Recieve and embed user query
+    a. Receive and embed user query
     b. Fetch relevant chunks
     c. Feeding the prompt to the LLM
     d. Output the answer
 
 For the purpose of this project, we will be using:-
-1. LlamaParse for extacting data
+1. LlamaParse for extracting data
 2. Recursive Character text splitter from langchain for chunking data
 3. Jina AI to generate the embeddings
 4. pinecone vector db for storing the vector embeddings
